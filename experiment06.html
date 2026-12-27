@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Responsive Navigation with Flexbox - Vidushi"><title>Responsive Navigation with Flexbox | Vidushi</title><link rel="stylesheet" href="experiment.css"></head><body><header class="page-header"><a href="index.html">&lt;/&gt; WT.LAB · Vidushi</a></header><main class="experiment-wrap"><a class="back-link" href="index.html">← Back to all experiments</a><article class="experiment-card"><div class="lab-label">LAB 17–20 · EXPERIMENT 06</div><h1>Responsive Navigation with Flexbox</h1><p class="lead">Build a navigation bar using Flexbox and media queries that adapts to mobile and desktop screens.</p><h2>Aim</h2><p>Create a navigation bar that adjusts to different viewport widths.</p><h2>Concepts used</h2><ul><li>display:flex enables Flexbox</li><li>justify-content distributes items</li><li>align-items aligns items</li><li>@media applies styles at selected widths</li><li>viewport meta tag helps mobile scaling.</li></ul><h2>Sample code</h2><pre><code>&lt;nav class=&quot;navigation&quot;&gt;
+  &lt;strong&gt;My Website&lt;/strong&gt;
+  &lt;a href=&quot;#home&quot;&gt;Home&lt;/a&gt;
+  &lt;a href=&quot;#about&quot;&gt;About&lt;/a&gt;
+  &lt;a href=&quot;#contact&quot;&gt;Contact&lt;/a&gt;
+&lt;/nav&gt;
+&lt;style&gt;
+.navigation { display:flex; justify-content:space-between; align-items:center; }
+@media (max-width:600px) {
+  .navigation { flex-direction:column; }
+}
+&lt;/style&gt;</code></pre><h2>Expected output / observation</h2><div class="output"><p>On a wide screen, navigation items appear in a row. On a narrow screen, the media query changes the direction to a column.</p></div><h2>Conclusion</h2><p>In this experiment, I practised the basic concepts of responsive navigation with flexbox and understood how they are used while creating webpages.</p></article></main><footer class="page-footer">Introduction to Web Technologies · Vidushi · Chitkara University</footer></body></html>

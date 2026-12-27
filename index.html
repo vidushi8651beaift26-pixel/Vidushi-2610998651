@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Web Technology Lab Experiments Portfolio by Vidushi, Chitkara University.">
+  <meta name="author" content="Vidushi">
+  <title>Web Technology Lab | Vidushi</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">&lt;/&gt;</span><span>WT<span class="accent">.</span>LAB</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#experiments">Experiments</a><a href="#about">About</a>
+      <a class="nav-cta" href="#experiments">Explore labs <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse"></span> CHITKARA UNIVERSITY · 26CSE0106</div>
+        <h1>WEB TECHNOLOGY<br><span class="gradient-text">LAB PORTFOLIO.</span></h1>
+        <p class="hero-copy">A simple collection of my first-year practical work in HTML, CSS, responsive design and Bootstrap.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#experiments">Explore experiments <span>↓</span></a><a class="button button-ghost" href="#about">About this portfolio</a></div>
+        <div class="hero-meta"><div><strong>08</strong><span>Lab groups</span></div><i></i><div><strong>30</strong><span>Lab numbers</span></div><i></i><div><strong>HTML · CSS · JS</strong><span>Core technologies</span></div></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="code-window"><div class="window-top"><span></span><span></span><span></span><b>index.html</b></div>
+          <pre><span class="code-purple">&lt;main&gt;</span>
+  <span class="code-blue">&lt;h1&gt;</span>Hello, web!<span class="code-blue">&lt;/h1&gt;</span>
+  <span class="code-purple">&lt;p&gt;</span>
+    Build. Style. Create.
+  <span class="code-purple">&lt;/p&gt;</span>
+  <span class="code-green">&lt;button</span> class=<span class="code-yellow">"explore"</span><span class="code-green">&gt;</span>
+    Explore labs
+  <span class="code-green">&lt;/button&gt;</span>
+<span class="code-purple">&lt;/main&gt;</span></pre>
+          <div class="window-footer"><span>●</span> All systems ready <span class="footer-right">HTML / CSS</span></div>
+        </div>
+        <div class="floating-tag tag-html">HTML <b>5</b></div><div class="floating-tag tag-css">CSS <b>3</b></div><div class="floating-tag tag-responsive">↗ Responsive</div>
+      </div>
+      <div class="hero-bottom">SCROLL TO DISCOVER <span>⌄</span></div>
+    </section>
+
+    <section class="section intro-strip">
+      <div><span class="section-kicker">THE COURSE</span><h2>Learning web development.</h2></div>
+      <p>Each lab focuses on a practical web development skill. Select an experiment to open its own page with the aim, concepts, sample code and expected output.</p>
+    </section>
+
+    <section class="section experiments-section" id="experiments">
+      <div class="section-heading"><div><span class="section-kicker">THE WORK</span><h2>Lab <span class="accent">experiments.</span></h2></div><div class="filter-wrap"><label for="labFilter">Filter by topic</label><select id="labFilter"><option value="all">All experiments</option><option value="html">HTML</option><option value="css">CSS</option><option value="responsive">Responsive design</option><option value="bootstrap">Bootstrap</option></select></div></div>
+
+      <article class="lab-card" data-category="html">
+        <div class="lab-number">01 <span>— 02</span></div><div class="lab-content">
+          <div class="lab-topline"><span class="tag">WEB FUNDAMENTALS</span><span class="co">CO1</span></div>
+          <h3>Client–Server Architecture & HTTP</h3>
+          <p>Explain client–server architecture and observe HTTP requests and responses using browser developer tools.</p>
+          <div class="mini-demo"><div class="demo-label">REQUEST / RESPONSE FLOW</div><div class="flow"><div class="flow-node"><span>💻</span><b>Client</b><small>Browser</small></div><div class="flow-arrow"><span>HTTP request</span><b>⟶</b><span>HTTP response</span></div><div class="flow-node"><span>🖥️</span><b>Server</b><small>Website host</small></div></div><button class="small-button" id="httpDemo">Simulate request</button><p class="demo-result" id="httpResult" aria-live="polite">Click to see a sample HTTP exchange.</p></div>
+          <div class="lab-footer"><span>Concepts: Client · Server · HTTP · DevTools</span><a class="lab-index open-experiment" href="experiment01.html">Open experiment →</a></div>
+        </div>
+      </article>
+
+      <article class="lab-card" data-category="html">
+        <div class="lab-number">03 <span>— 06</span></div><div class="lab-content">
+          <div class="lab-topline"><span class="tag">HTML STRUCTURE</span><span class="co">CO2</span></div>
+          <h3>Build a Semantic Blog Webpage</h3>
+          <p>Create a basic blog with a header, paragraph text, ordered and unordered lists, an image, hyperlinks, and semantic HTML elements.</p>
+          <div class="mini-demo blog-demo"><div class="demo-label">LIVE PREVIEW</div><div class="mock-blog"><div class="mock-blog-head">the daily journal <span>HOME　 ABOUT　 BLOG</span></div><div class="mock-blog-body"><span class="mock-category">DESIGN · 4 MIN READ</span><h4>Little ideas, big beginnings.</h4><p>A blog layout uses semantic elements to give content a meaningful structure.</p><div class="mock-blog-bottom"><span>01. Header</span><span>02. Main content</span><span>03. Footer</span></div></div></div></div>
+          <div class="lab-footer"><span>Concepts: HTML · Lists · Links · Semantic tags</span><a class="lab-index open-experiment" href="experiment02.html">Open experiment →</a></div>
+        </div>
+      </article>
+
+      <article class="lab-card" data-category="html">
+        <div class="lab-number">07 <span>— 10</span></div><div class="lab-content">
+          <div class="lab-topline"><span class="tag">FORMS & TABLES</span><span class="co">CO2</span></div>
+          <h3>Contact Form & Product Listing</h3>
+          <p>Design a contact form with text fields, radio buttons, checkboxes, a dropdown and textarea. Create a product listing using an HTML table, borders and cell spacing. Add a favicon and SEO meta tags.</p>
+          <div class="mini-demo"><div class="demo-label">INTERACTIVE CONTACT FORM</div><form id="contactDemo" class="demo-form"><div class="form-row"><label>Name<input required placeholder="Your name"></label><label>Email<input type="email" required placeholder="you@example.com"></label></div><label>Topic<select><option>General enquiry</option><option>Product feedback</option><option>Support</option></select></label><label class="checkline"><input type="checkbox"> I agree to be contacted.</label><button class="small-button" type="submit">Submit form</button><p class="demo-result" id="formResult" aria-live="polite"></p></form><div class="product-table"><b>Sample product listing</b><table><tr><th>Product</th><th>Category</th><th>Price</th></tr><tr><td>Notebook</td><td>Stationery</td><td>₹120</td></tr><tr><td>Desk lamp</td><td>Home</td><td>₹650</td></tr></table></div></div>
+          <div class="lab-footer"><span>Concepts: Forms · Inputs · Tables · Metadata</span><a class="lab-index open-experiment" href="experiment03.html">Open experiment →</a></div>
+        </div>
+      </article>
+
+      <article class="lab-card" data-category="css">
+        <div class="lab-number">11 <span>— 12</span></div><div class="lab-content">
+          <div class="lab-topline"><span class="tag">CSS FOUNDATIONS</span><span class="co">CO3</span></div>
+          <h3>CSS Styling, Selectors & Specificity</h3>
+          <p>Apply internal and external CSS. Use class, ID and element selectors, and demonstrate rule precedence and specificity across inline, internal and external styles.</p>
+          <div class="mini-demo"><div class="demo-label">SELECTOR PLAYGROUND</div><div class="selector-play"><div class="selector-controls"><button class="selector-btn active" data-style="element">Element</button><button class="selector-btn" data-style="class">Class</button><button class="selector-btn" data-style="id">ID</button><button class="selector-btn" data-style="inline">Inline</button></div><div class="selector-target" id="selectorTarget">Style this paragraph!</div><p class="demo-result" id="selectorResult">Element selector: p { color: ... }</p></div></div>
+          <div class="lab-footer"><span>Concepts: External CSS · Selectors · Cascade · Specificity</span><a class="lab-index open-experiment" href="experiment04.html">Open experiment →</a></div>
+        </div>
+      </article>
+
+      <article class="lab-card" data-category="css">
+        <div class="lab-number">13 <span>— 16</span></div><div class="lab-content">
+          <div class="lab-topline"><span class="tag">CSS VISUAL DESIGN</span><span class="co">CO3</span></div>
+          <h3>Text, Colors & The CSS Box Model</h3>
+          <p>Style text, backgrounds, borders, padding and margins. Explore the box model and compare CSS units such as em, rem, %, and px.</p>
+          <div class="mini-demo"><div class="demo-label">BOX MODEL EXPLORER</div><div class="box-play"><div class="margin-box"><span class="box-caption">MARGIN</span><div class="border-box"><span class="box-caption">BORDER</span><div class="padding-box"><span class="box-caption">PADDING</span><div class="content-box">CONTENT</div></div></div></div><div class="box-note">The CSS box model: content → padding → border → margin.</div></div></div>
+          <div class="lab-footer"><span>Concepts: Typography · Colors · Spacing · CSS units</span><a class="lab-index open-experiment" href="experiment05.html">Open experiment →</a></div>
+        </div>
+      </article>
+
+      <article class="lab-card" data-category="responsive">
+        <div class="lab-number">17 <span>— 20</span></div><div class="lab-content">
+          <div class="lab-topline"><span class="tag">RESPONSIVE DESIGN</span><span class="co">CO3</span></div>
+          <h3>Flexbox Navigation & Media Queries</h3>
+          <p>Design a responsive navigation bar with Flexbox properties such as justify-content and align-items. Use media queries, min-width, max-width and the viewport meta tag.</p>
+          <div class="mini-demo"><div class="demo-label">RESPONSIVE NAV PREVIEW</div><div class="responsive-preview"><div class="responsive-nav"><b>BRAND.</b><span>Home</span><span>About</span><span>Work</span><span>Contact</span></div><div class="responsive-content"><b>Resize your browser window</b><p>This navigation layout adapts to smaller screens.</p></div></div><p class="demo-result">Try resizing the page to see the layout change.</p></div>
+          <div class="lab-footer"><span>Concepts: Flexbox · Media queries · Viewport · Breakpoints</span><a class="lab-index open-experiment" href="experiment06.html">Open experiment →</a></div>
+        </div>
+      </article>
+
+      <article class="lab-card" data-category="css">
+        <div class="lab-number">21 <span>— 26</span></div><div class="lab-content">
+          <div class="lab-topline"><span class="tag">CSS INTERACTIONS</span><span class="co">CO4</span></div>
+          <h3>Hover Effects, Pseudo-elements & Animation</h3>
+          <p>Create hover effects using :hover and :active. Use ::before and ::after to add decorative content, and develop a simple CSS animation.</p>
+          <div class="mini-demo"><div class="demo-label">HOVER & ANIMATION PLAYGROUND</div><div class="interaction-play"><button class="hover-card">Hover over me <span>✦</span></button><div class="animated-shape"></div><p class="pseudo-example">This label has a pseudo-element.</p></div></div>
+          <div class="lab-footer"><span>Concepts: Pseudo-classes · Pseudo-elements · Transitions · Animation</span><a class="lab-index open-experiment" href="experiment07.html">Open experiment →</a></div>
+        </div>
+      </article>
+
+      <article class="lab-card" data-category="bootstrap">
+        <div class="lab-number">27 <span>— 30</span></div><div class="lab-content">
+          <div class="lab-topline"><span class="tag">BOOTSTRAP & DEPLOYMENT</span><span class="co">CO5 · CO6</span></div>
+          <h3>Bootstrap Grid & Static Website Deployment</h3>
+          <p>Develop a webpage layout using the Bootstrap Grid System and Utility Classes. Design and deploy a static website to GitHub Pages.</p>
+          <div class="mini-demo"><div class="demo-label">12-COLUMN GRID CONCEPT</div><div class="grid-demo"><div class="grid-cell span-6">col-6</div><div class="grid-cell span-6">col-6</div><div class="grid-cell span-4">col-4</div><div class="grid-cell span-4">col-4</div><div class="grid-cell span-4">col-4</div><div class="grid-cell span-3">col-3</div><div class="grid-cell span-3">col-3</div><div class="grid-cell span-3">col-3</div><div class="grid-cell span-3">col-3</div></div></div>
+          <div class="lab-footer"><span>Concepts: Bootstrap · Grid · Utilities · GitHub Pages</span><a class="lab-index open-experiment" href="experiment08.html">Open experiment →</a></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="about-section" id="about"><div class="about-inner"><div><span class="section-kicker">ABOUT THE STUDENT</span><h2>My web technology lab work.</h2></div><div class="about-copy"><p>I am a first-year student learning the basics of web development. This page brings together the experiments completed in my Introduction to Web Technologies laboratory.</p><div class="student-details"><div><span>STUDENT</span><b>Vidushi</b></div><div><span>COURSE CODE</span><b>26CSE0106</b></div><div><span>UNIVERSITY</span><b>Chitkara University</b></div></div></div></div></section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">&lt;/&gt;</span><span>WT<span class="accent">.</span>LAB</span></a><span>Introduction to Web Technologies · 2026</span><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
